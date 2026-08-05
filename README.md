@@ -181,11 +181,14 @@ millions of people love ❤️
 
 ---
 
+
 # 🚀 Current Focus
 
-<img align="right" width="280" src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif"/>
+<div align="center">
 
-### 🌱 What I'm doing
+<img src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif" width="220"/>
+
+### 🌱 What I'm Doing
 
 ✨ Learning Full Stack Development
 
@@ -199,7 +202,7 @@ millions of people love ❤️
 
 🌍 Learning Open Source
 
-<br><br><br><br><br><br>
+</div>
 
 ---
 
